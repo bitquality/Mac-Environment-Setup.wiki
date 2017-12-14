@@ -1,5 +1,10 @@
 Welcome to the Mac-Environment-Setup wiki!
 
+Set write permissions on imp directories once for all:
+
+` sudo chown -R $(whoami) /usr/local/lib/node_modules`
+ `sudo chown -R $(whoami) /usr/local/bin`
+
 
 `Set environment variables for Mac`: 
 
