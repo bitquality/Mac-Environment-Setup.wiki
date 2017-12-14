@@ -7,7 +7,7 @@ Set write permissions on imp directories once for all:
  `sudo chown -R $(whoami) /usr/local/bin`
 
 
-`Set environment variables for Mac`: 
+Set environment variables for Mac: 
 
 1. export ANDROID_HOME=/Users/username123/Library/Android/sdk
 2. export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
