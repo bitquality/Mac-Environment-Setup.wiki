@@ -35,6 +35,6 @@ add below to the textedit which is open:
 
 Save document in TextEdit and everything is saved globally.
 
-`Find History of commands in Mac Terminal window`:
+**Find History of commands in Mac Terminal window**:
 
 Enter search text and press Ctrl + R and then i search review appears press arrow to select the one you are looking for
