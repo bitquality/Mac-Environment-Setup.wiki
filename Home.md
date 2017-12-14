@@ -15,6 +15,22 @@ Set environment variables for Mac:
 4. export PATH=$JAVA_HOME/bin:$PATH
 
 
-`Read or list all env variables`:
+Read or list all env variables:
 
-printenv
+`printenv`
+
+Creating bash profile for first time use to store env vars:
+
+First create a ~/.bash_profile from terminal:
+
+`touch ~/.bash_profile`
+
+then type the following:
+
+`open -a TextEdit.app ~/.bash_profile`
+
+add below to the textedit which is open:
+
+`export TOMCAT_HOME=/Library/Tomcat/Home`
+
+Save document in TextEdit and everything is saved globally.
