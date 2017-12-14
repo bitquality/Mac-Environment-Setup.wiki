@@ -1,13 +1,13 @@
 Welcome to the Mac-Environment-Setup wiki!
 
-Set write permissions on imp directories once for all:
+**Set write permissions on imp directories once for all**:
 
 ` sudo chown -R $(whoami) /usr/local/lib/node_modules`
 
  `sudo chown -R $(whoami) /usr/local/bin`
 
 
-Set environment variables for Mac: 
+**Set environment variables for Mac**: 
 
 1. export ANDROID_HOME=/Users/username123/Library/Android/sdk
 2. export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
@@ -15,11 +15,11 @@ Set environment variables for Mac:
 4. export PATH=$JAVA_HOME/bin:$PATH
 
 
-Read or list all env variables:
+**Read or list all env variables**:
 
 `printenv`
 
-Creating bash profile for first time use to store env vars:
+**Creating bash profile for first time use to store env vars**:
 
 First create a ~/.bash_profile from terminal:
 
