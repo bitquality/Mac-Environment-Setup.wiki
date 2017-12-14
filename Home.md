@@ -34,3 +34,7 @@ add below to the textedit which is open:
 `export TOMCAT_HOME=/Library/Tomcat/Home`
 
 Save document in TextEdit and everything is saved globally.
+
+`Find History of commands in Mac Terminal window`:
+
+Enter search text and press Ctrl + R and then i search review appears press arrow to select the one you are looking for
