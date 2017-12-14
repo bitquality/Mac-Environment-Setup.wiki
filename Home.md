@@ -1,0 +1,14 @@
+Welcome to the Mac-Environment-Setup wiki!
+
+
+`Set environment variables for Mac`: 
+
+1. export ANDROID_HOME=/Users/username123/Library/Android/sdk
+2. export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+3. export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk-9.0.1.jdk/Contents/Home
+4. export PATH=$JAVA_HOME/bin:$PATH
+
+
+`Read or list all env variables`:
+
+printenv
